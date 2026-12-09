@@ -4,9 +4,11 @@
 
 **Zajęcia nr / temat:** Laboratorium 8 — Projekt generacyjny, część 3: generowanie i ocena tekstu
 
-**Autor / grupa:** Bartek / \[Wpisz numer grupy\]
+**Autor:** Bartosz Paluda
 
 **Data:** 09.12.2026
+
+**Link do Github'a:** https://github.com/bartoszpaluda/Projekt-generacyjny-czesc-3-generowanie-i-ocena-tekstu
 
 ## 1. Cel ćwiczenia
 
